@@ -6,4 +6,4 @@ You can use this function basically anywhere inside your script. This function r
 
 We can run code synchronously or asynchronously. We do not know when an asynchronous function will end, so the REST API can not wait for code execution. You should always use the postback function to get the results if running NodeJS scripts, otherwise the results will be empty.
 
-Please refer to the reusable postback functions on the scoped-app repo for more information.
+Please refer to the [reusable helpers](https://github.com/servicenow-node-bridge/scoped-app/wiki/Reusable-helpers) (amongst others, also postback functions) on the scoped-app repo for more information.
